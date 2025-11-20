@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabeleireiro & Unhas - Sílvia Gil -</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css" />
+    <style>
+       body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+header {
+  background-color: #f7c7c9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+
+header img {
+  height: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  margin-left: 30px;
+  font-weight: 500;
+}
+
+.hero img {
+  display: block;
+  margin: 0 auto;
+  width: 80%;
+  height: auto;
+}
+
+.quote-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.quote-section img {
+  height: 70px;
+}
+
+.quote-section p {
+  font-style: italic;
+  margin-top: 15px;
+}
+
+/* Footer */
+.footer-contacts {
+  width: 100%;
+  background: #f9bdbc;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 60px 90px 40px 100px;
+  min-height: 220px;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.footer-section {
+  flex: 1;
+}
+
+.footer-section h4 {
+  font-size: 1.3em;
+  margin-bottom: 18px;
+}
+
+.footer-section p {
+  font-size: 1.1em;
+  margin: 14px 0 0 0;
+}
+
+.footer-section.redes {
+  text-align: right;
+  min-width: 230px;
+}
+
+.icones {
+  margin-top: 24px;
+}
+
+.icones a {
+  display: inline-block;
+  margin-left: 12px;
+}
+
+.icones img {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.2s ease;
+}
+
+.icones img:hover {
+  transform: scale(1.1);
+}
+
+/* Galeria */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+  header {
+    flex-direction:row;
+    padding: 15px;
+  }
+  .menu-toggle {
+  display: none;
+  font-size: 2em;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  nav a {
+    margin: 8px 0;
+    font-size: 1.1em;
+  }
+
+  .hero img {
+    width: 100%;
+  }
+
+  .footer-contacts {
+    flex-direction:unset;
+    text-align: left;
+    padding: 20px;
+  }
+
+  .footer-section.redes {
+    text-align: right;
+    margin-top: 20px;
+    flex-direction:column-reverse;
+    font-size: small;
+  }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <img src="logotipo.png" alt="Sílvia Gil">
+        </div>
+        <nav>
+            <a href="quem-somos.html">Quem somos</a>
+            <a href="espaco.html">Espaço</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="primeira.JPG" alt="Salão Sílvia Gil">
+    </section>
+
+    <section class="quote-section">
+        <img src="logotipo.png" alt="Sílvia Gil Logo"><br>
+        <br>
+        <p>"O Cabeleireiro é muito mais que um profissional de tesouras, é um artista que transforma fios em expressão."</p>
+    </section>
+
+    <!-- FOOTER CORRIGIDO -->
+    <footer class="footer-contacts">
+        <div class="footer-section">
+            <h4>Contactos</h4>
+            <p><strong>Telemóvel:</strong><br> +351 911 978 096</p>
+            <p><strong>Horário:</strong><br>Terça a sexta 10h00-19h30<br> Sábado 9h00-18h00</p>
+        </div>
+        <div class="footer-section redes">
+            <h4>Redes Sociais</h4>
+            <div class="icones">
+                <a href="https://www.instagram.com/cabeleireirosilviagil/" target="_blank">
+                    <img src="instagram.png" alt="Instagram" />
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61583085351715" target="_blank">
+                    <img src="facebook.png" alt="Facebook" />
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
